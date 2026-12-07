@@ -12,7 +12,7 @@ Yuming is working on an app based on this workshop material and will publish it 
 
 ## Language
 
-This version is made for Chinese students studying an international curriculum, such as AP or A-level. If you do not need the Chinese version, you can simply remove the Chinese parts and keep the English.
+This version is for Chinese students studying the international-curriculum subject AP Business with Personal Finance (国际课程 AP 商业与个人理财). If you do not need the Chinese version, you can simply remove the Chinese parts and keep the English.
 
 ## Files
 
