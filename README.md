@@ -8,7 +8,7 @@ Everyone is welcome to give advice and build on this project. You may change any
 
 ## An app is on the way
 
-Yuming is working on an app based on this workshop material and will publish it as soon as he finishes.
+I am working on an app based on this workshop material and will publish it as soon as I finish.
 
 ## Language
 
